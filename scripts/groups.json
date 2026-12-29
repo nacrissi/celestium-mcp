@@ -1,0 +1,25 @@
+{
+  "open": [
+    { "heading": "What does my birth chart say about me?", "tools": ["get_natal_reading", "get_natal_chart", "get_human_design"] },
+    { "heading": "What does today hold for me?", "tools": ["get_cosmic_weather", "check_in"] },
+    { "heading": "Is this a good moment for it?", "tools": ["rate_moment", "get_best_hours"] },
+    { "heading": "What is the sky doing right now?", "tools": ["get_sky_now", "get_planet_positions", "get_moon", "get_void_of_course_moon", "get_retrogrades"] },
+    { "heading": "When is the next eclipse or new Moon?", "tools": ["get_eclipses", "get_lunations"] },
+    { "heading": "What does this eclipse mean?", "tools": ["debrief_sky_event"] },
+    { "heading": "What planetary hour is it where I am?", "tools": ["get_planetary_hours", "get_sunrise_sunset"] },
+    { "heading": "What practice fits today's sky?", "tools": ["get_ritual"] },
+    { "heading": "What do other traditions say?", "tools": ["get_numerology", "get_mayan_day"] },
+    { "heading": "What do the cards or the coins say?", "tools": ["draw_tarot", "cast_i_ching"] },
+    { "heading": "Can I keep this reading?", "tools": ["save_reading_page"] }
+  ],
+  "account": [
+    { "heading": "What is coming for me?", "tools": ["get_transits", "get_transit_timeline", "get_transit_themes", "get_transit_perfections"] },
+    { "heading": "What chapter of life am I in?", "tools": ["get_time_lords", "get_progressions", "get_return_chart", "get_year_ahead"] },
+    { "heading": "When is a good time to do it?", "tools": ["find_auspicious_windows"] },
+    { "heading": "What was that period about?", "tools": ["review_period", "correlate_journal", "find_common_threads"] },
+    { "heading": "How do we fit together?", "tools": ["compare_charts"] },
+    { "heading": "Where would life feel different?", "tools": ["get_relocated_chart", "score_location", "find_travel_destinations"] },
+    { "heading": "What do the finer techniques show in my chart?", "tools": ["get_chart_technique", "get_sidereal_positions", "get_heliacal_phases"] },
+    { "heading": "What does another tradition say?", "tools": ["ask_horary", "get_bazi"] }
+  ]
+}
